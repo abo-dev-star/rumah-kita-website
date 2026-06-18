@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2f4f4f;
+  --color-primary-dark: #1a3636;
+  --color-primary-light: #4a7a7a;
+  --color-secondary: #f5f5dc;
+  --color-accent: #e2725b;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(100px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
